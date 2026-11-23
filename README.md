@@ -1,4 +1,4 @@
-# Advanced Machine Learning (NWI-NM141)
+# Theory of Machine Learning (NWI-NM141)
 
   * Master course at Radboud University - 3 EC
   * Teaching Assistants: [Mauricio Diaz-Ortiz](https://www.ru.nl/en/people/diaz-ortiz-jr-m), [Daniele Bersano](https://www.ru.nl/en/people/bersano-d)
